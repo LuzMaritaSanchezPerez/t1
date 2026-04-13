@@ -1,0 +1,10 @@
+C:\Users\UCC20321\source\repos\Tienda_Electrónica\Tienda_Electrónica\bin\Debug\Tienda_Electrónica.exe.config
+C:\Users\UCC20321\source\repos\Tienda_Electrónica\Tienda_Electrónica\bin\Debug\Tienda_Electrónica.exe
+C:\Users\UCC20321\source\repos\Tienda_Electrónica\Tienda_Electrónica\bin\Debug\Tienda_Electrónica.pdb
+C:\Users\UCC20321\source\repos\Tienda_Electrónica\Tienda_Electrónica\bin\Debug\Biblioteca.dll
+C:\Users\UCC20321\source\repos\Tienda_Electrónica\Tienda_Electrónica\bin\Debug\Biblioteca.pdb
+C:\Users\UCC20321\source\repos\Tienda_Electrónica\Tienda_Electrónica\obj\Debug\Tienda_Electrónica.csproj.AssemblyReference.cache
+C:\Users\UCC20321\source\repos\Tienda_Electrónica\Tienda_Electrónica\obj\Debug\Tienda_Electrónica.csproj.CoreCompileInputs.cache
+C:\Users\UCC20321\source\repos\Tienda_Electrónica\Tienda_Electrónica\obj\Debug\Tienda_E.DF595AED.Up2Date
+C:\Users\UCC20321\source\repos\Tienda_Electrónica\Tienda_Electrónica\obj\Debug\Tienda_Electrónica.exe
+C:\Users\UCC20321\source\repos\Tienda_Electrónica\Tienda_Electrónica\obj\Debug\Tienda_Electrónica.pdb
